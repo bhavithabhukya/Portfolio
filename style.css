@@ -1,0 +1,101 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Header Section */
+header {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #4b7bec;
+  color: white;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  background-color: #fff;
+  color: #4b7bec;
+  font-size: 60px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+header h1 {
+  margin: 10px 0 5px;
+  font-size: 36px;
+}
+
+header .title {
+  margin: 0 0 15px;
+  font-size: 20px;
+  font-style: italic;
+}
+
+header .intro {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Skills Section */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #4b7bec;
+}
+
+.skills-list span {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #4b7bec;
+  color: white;
+  border-radius: 20px;
+}
+
+/* Projects Section */
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project {
+  background-color: #e3e3e3;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+/* Contact Section */
+#contact a {
+  color: #4b7bec;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
